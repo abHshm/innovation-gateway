@@ -1,0 +1,21 @@
+{
+    "status_submitted": "Submitted",
+    "status_under_review": "Under review",
+    "status_needs_revision": "Needs revision",
+    "status_approved": "Approved",
+    "status_rejected": "Rejected",
+    "stage_incubating": "Incubating",
+    "stage_prototype": "Prototype",
+    "stage_pilot": "Pilot",
+    "stage_launched": "Launched",
+    "stage_completed": "Completed",
+    "role_admin": "Admin",
+    "role_reviewer": "Reviewer",
+    "role_innovator": "Innovator",
+    "type_industry": "Industry",
+    "type_government": "Government",
+    "type_academic": "Academic",
+    "type_ngo": "NGO",
+    "partner_active": "Active",
+    "partner_inactive": "Inactive"
+}
